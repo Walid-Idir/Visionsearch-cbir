@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-[#07090f] text-slate-100 antialiased selection:bg-indigo-500/30 selection:text-indigo-200;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(99, 102, 241, 0.14), transparent),
+      radial-gradient(ellipse 60% 40% at 90% 10%, rgba(16, 185, 129, 0.06), transparent);
+    background-attachment: fixed;
+  }
+}
+
+/* Custom sleek dark range sliders */
+input[type="range"].cbir-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].cbir-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(51, 65, 85, 0.7);
+}
+
+input[type="range"].cbir-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #818cf8;
+  border: 2px solid #0c101b;
+  box-shadow: 0 0 0 2px rgba(129, 140, 248, 0.35);
+  margin-top: -5px;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type="range"].cbir-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: #a5b4fc;
+}
+
+input[type="range"].cbir-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(51, 65, 85, 0.7);
+}
+
+input[type="range"].cbir-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #818cf8;
+  border: 2px solid #0c101b;
+  box-shadow: 0 0 0 2px rgba(129, 140, 248, 0.35);
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07090f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
