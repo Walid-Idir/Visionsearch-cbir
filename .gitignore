@@ -1,0 +1,29 @@
+# Python / Backend
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+backend/index/*.npz
+backend/index/*.json
+
+# Heavy datasets (downloadable via scripts/download_caltech101.py)
+backend/data/caltech-101/
+backend/data/_tmp_*/
+backend/data/clothing-dataset/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+
+# Intermediate draft deliverables (keep final EMSI report, 10-min deck & demo video)
+Rapport_VisionSearch_CBIR.docx
+VisionSearch_CBIR_10min.pptx
+VisionSearch_CBIR_Presentation.pptx
+
+# Office temporary lock files & OS / IDE
+~$*
+.DS_Store
+Thumbs.db
+.vscode/
