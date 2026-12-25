@@ -16,11 +16,13 @@ frontend/node_modules/
 frontend/.next/
 frontend/out/
 frontend/.env*.local
+frontend/next-env.d.ts
 
-# Intermediate draft deliverables (keep final EMSI report, 10-min deck & demo video)
-Rapport_VisionSearch_CBIR.docx
-VisionSearch_CBIR_10min.pptx
-VisionSearch_CBIR_Presentation.pptx
+# Local deliverables (reports, slides, demo video, scripts)
+*.docx
+*.pptx
+*.mp4
+script_presentation_*.txt
 
 # Office temporary lock files & OS / IDE
 ~$*
